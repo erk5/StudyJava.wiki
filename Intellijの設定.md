@@ -1,8 +1,13 @@
 # Topics
 ### [・メモリサイズを増やしたい ](#setting_1)
+### [・ファイルのエンコードをUTF-8にしたい ](#setting_2)
 
+# 環境
+IntelliJ IDEA 15
+
+# Details
 <a name ="setting_1">
-### 1. メモリサイズを増やしたい
+### ・メモリサイズを増やしたい
 
 ${Intellijのインストールディレクトリ}\bin\idea64.exe.vmoptions
 
@@ -24,3 +29,10 @@ XmsとXmxを適当なサイズに変更する。
 
 Xms：Java ヒープの初期サイズと最小サイズ
 Xmx：Java ヒープの最大サイズ
+
+<a name ="setting_2">
+### ・ファイルのエンコードをUTF-8にしたい
+
+1. File -> Settings で設定画面を開く
+2. Editor -> File Encodings を選択する
+3. 「IDE Encoding」「Project Encoding」を"UTF-8"に変更して「OK：ボタンをクリックする
