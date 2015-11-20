@@ -1,6 +1,8 @@
-[Go Target Pos1](#setting_1)
+# Topics
+### [・メモリサイズを増やしたい ](#setting_1)
 
-<a name ="setting_1"># 1. メモリサイズを増やしたい
+<a name ="setting_1">
+### 1. メモリサイズを増やしたい
 
 ${Intellijのインストールディレクトリ}\bin\idea64.exe.vmoptions
 
@@ -22,4 +24,3 @@ XmsとXmxを適当なサイズに変更する。
 
 Xms：Java ヒープの初期サイズと最小サイズ
 Xmx：Java ヒープの最大サイズ
-
