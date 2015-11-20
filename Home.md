@@ -1,1 +1,1 @@
-Welcome to the StudyJava wiki!
+[Google][1]」
