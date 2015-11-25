@@ -66,7 +66,7 @@ Xmx：Java ヒープの最大サイズ
 ※変更したいファイルの種類毎に実施してください
 
 <a name ="setting_6">
-### ・フスペースやタブを表示したい
+### ・スペースやタブを表示したい
 
 1. File -> Settings で設定画面を開く
 2. Editor -> General -> Appearance を選択する
